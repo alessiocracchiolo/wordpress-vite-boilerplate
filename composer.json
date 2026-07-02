@@ -1,0 +1,30 @@
+{
+  "name": "at/presspack",
+  "description": "Minimalist WordPress theme",
+  "repositories": [
+    {
+      "type": "composer",
+      "url": "https://wpackagist.org"
+    },
+    {
+      "type": "composer",
+      "url": "https://pivvenit.github.io/acf-composer-bridge/composer/v3/wordpress-plugin/"
+    }
+  ],
+  "require": {
+    "wpackagist-plugin/contact-form-7": "*",
+    "wpackagist-plugin/better-wp-security": "*",
+    "wpackagist-plugin/classic-editor": "*",
+    "roots/soil": "*",
+    "advanced-custom-fields/advanced-custom-fields-pro": "*"
+  },
+  "require-dev": {
+    "paulthewalton/acf-pro-stubs": "5.8.9.1"
+  },
+  "config": {
+    "allow-plugins": {
+      "pivvenit/acf-pro-installer": true,
+      "composer/installers": true
+    }
+  }
+}

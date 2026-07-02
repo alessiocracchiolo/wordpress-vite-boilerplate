@@ -1,0 +1,14 @@
+@layer components{
+    .wp-block-image{
+        @apply col-span-full md:col-span-10 md:col-start-2;
+    }
+    .wp-block-quote{
+        @apply col-span-full md:col-span-10 md:col-start-2;
+        p{
+            @apply opacity-80 md:opacity-100 text-4xl md:text-5xl;
+        }
+        cite{
+            @apply block not-italic text-right md:text-xl uppercase mt-4 md:mt-5;
+        }
+    }
+}
